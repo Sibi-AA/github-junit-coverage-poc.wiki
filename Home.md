@@ -16,4 +16,3 @@ Both must pass. The thresholds live in GitHub settings, so local Maven builds ar
 - [How It Works](How-It-Works)
 - [Configuration Guide](Configuration-Guide)
 - [What We Tested](What-We-Tested)
-- [Before Using It in AEM](Before-Using-It-in-AEM)
